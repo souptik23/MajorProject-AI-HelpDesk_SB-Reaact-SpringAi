@@ -1,0 +1,12 @@
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/SpringAiHelpDeskBackendApplication.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/config/AiConfig.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/controller/AiController.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/model/Priority.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/model/Status.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/model/Ticket.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/repository/TicketRepository.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/service/AiService.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/service/TicketService.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/tools/CurrentDateTimeTool.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/tools/CurrentLocationTool.java
+/home/souptik/Desktop/CODE/Spring/Spring AI/spring_ai_help-desk-project/spring_ai_help-desk-backend/src/main/java/com/souptik/aihelpdesk/spring_ai_helpdeskbackend/tools/TicketDatabaseTools.java
